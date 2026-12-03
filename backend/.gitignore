@@ -1,4 +1,15 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
 .venv/
+venv/
 __pycache__/
-*.pyc
-campaigns.db
+*.py[cod]
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
