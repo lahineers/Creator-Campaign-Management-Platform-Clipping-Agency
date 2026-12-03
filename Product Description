@@ -1,0 +1,26 @@
+# Creator Campaign Management Platform
+
+A full-stack creator campaign management platform designed to help podcasters, gaming streamers, and digital content creators distribute their content through short-form clips.
+
+The platform connects creators with a network of clippers who transform long-form content, such as podcast episodes and livestreams, into engaging short-form videos for platforms like YouTube Shorts, Instagram Reels, and TikTok.
+
+### Core Features
+
+- **Creator Dashboard:** Create and manage campaigns, set budgets and reward structures, monitor submissions, and analyse campaign performance.
+- **Clipper Dashboard:** Discover campaigns, submit clips, track approval status, monitor views, and manage earnings.
+- **Admin Dashboard:** Manage users, campaigns, submissions, approvals, rewards, and platform activity.
+- **Campaign Management:** Campaign creation, editing, participation, deadlines, budgets, and reward configuration.
+- **Analytics and Performance Tracking:** View tracking, campaign comparisons, clip performance, leaderboards, and reporting.
+- **Submission Management:** Clip submissions, moderation, approval workflows, and performance verification.
+- **Reward Management:** Track clipper earnings, campaign budgets, reward calculations, and payout records.
+
+### Technology Stack
+
+- Frontend: React, Vite, JavaScript
+- Backend: Python, FastAPI
+- Database: SQLAlchemy with SQLite initially, with PostgreSQL planned for production
+- API: RESTful APIs
+
+### Project Goal
+
+Build a scalable platform that simplifies short-form content distribution by combining campaign management, creator-clipping workflows, performance analytics, and reward management in one place.
